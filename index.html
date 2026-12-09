@@ -1,0 +1,131 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NONDA â€” Beyond Limits | Technical Streetwear</title>
+<meta name="description" content="NONDA 001 â€” First Drop. Technical streetwear built for everyday, designed to move.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lexend+Exa:wght@200;300;400&family=Syncopate:wght@400;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="images/hero.jpg">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="logo" viewBox="0 0 64 44">
+    <path d="M32 2 L62 42 H2 Z" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M22 22 L42 22 L32 9 Z" fill="currentColor"/>
+    <path d="M20 26 q4 4 0 8 q-4 -4 0 -8 M16 30 q4 -4 8 0 q-4 4 -8 0" fill="currentColor" stroke="currentColor" stroke-width="1"/>
+    <path d="M37 26 L46 36 M46 26 L37 36" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+  </symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M16.5 16.5 21 21" stroke="currentColor" stroke-width="1.4"/></symbol>
+  <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M4 21c1-4.5 4.5-6.5 8-6.5s7 2 8 6.5" fill="none" stroke="currentColor" stroke-width="1.4"/></symbol>
+  <symbol id="i-bag" viewBox="0 0 24 24"><path d="M5 8h14l-1 13H6z" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M9 8V6a3 3 0 0 1 6 0v2" fill="none" stroke="currentColor" stroke-width="1.4"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M3 7h18M3 12h18M3 17h18" stroke="currentColor" stroke-width="1.4"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19" stroke="currentColor" stroke-width="1.4"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M3 12h17M14 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.4"/></symbol>
+  <symbol id="i-ig" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="17.3" cy="6.7" r="1.1" fill="currentColor"/></symbol>
+  <symbol id="i-tt" viewBox="0 0 24 24"><path d="M14 3v11.5a3.5 3.5 0 1 1-3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M14 3c.5 3 2.5 5 5.5 5.3" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+</svg>
+
+<!-- 1. CABECERA -->
+<div class="announce" id="announce">NONDA 001 â€” FIRST DROP</div>
+<header class="header">
+  <a href="#" class="brand" aria-label="NONDA inicio">
+    <img src="images/logo.png" alt="NONDA" class="brand-logo">
+  </a>
+  <nav class="nav" id="nav">
+    <a href="#drop">SHOP</a><a href="#drop">MEN</a><a href="#drop">WOMEN</a><a href="#outdoor">OUTDOOR</a><a href="#footer">ABOUT</a>
+  </nav>
+  <div class="icons">
+    <button class="icon" id="searchBtn" aria-label="Buscar"><svg><use href="#i-search"/></svg></button>
+    <button class="icon hide-m" aria-label="Cuenta"><svg><use href="#i-user"/></svg></button>
+    <button class="icon cart-btn" id="cartBtn" aria-label="Carrito"><svg><use href="#i-bag"/></svg><span class="count" id="cartCount">0</span></button>
+    <button class="icon show-m" id="menuBtn" aria-label="MenÃº"><svg><use href="#i-menu"/></svg></button>
+  </div>
+</header>
+
+<!-- 2. PORTADA -->
+<section class="hero">
+  <img src="images/hero.jpg" alt="Modelos con prendas NONDA frente a arquitectura de hormigÃ³n" class="hero-img">
+  <div class="hero-content">
+    <div class="hero-logo"><img src="images/logo.png" alt="NONDA"></div>
+    <h1>BEYOND<br>LIMITS</h1>
+    <p class="hero-sub">NONDA 001 / TECHNICAL STREETWEAR</p>
+    <a href="#drop" class="btn-outline">DISCOVER THE COLLECTION</a>
+  </div>
+</section>
+
+<!-- 3. THE FIRST DROP -->
+<section class="drop" id="drop">
+  <h2 class="section-title"><span>THE FIRST DROP</span></h2>
+  <div class="grid" id="grid"></div>
+</section>
+
+<!-- 4. SECCIÃ“N INFERIOR -->
+<section class="outdoor" id="outdoor">
+  <img src="images/mountains.jpg" alt="MontaÃ±as" loading="lazy">
+  <div class="outdoor-text">
+    <h3>BUILT FOR EVERYDAY<br>DESIGNED TO MOVE</h3>
+    <p>TECHNICAL FABRICS / PREMIUM QUALITY / ALL CONDITIONS</p>
+  </div>
+  <img class="outdoor-logo" src="images/logo.png" alt="NONDA">
+</section>
+
+<!-- 5. FOOTER -->
+<footer class="footer" id="footer">
+  <div class="f-brand"><img src="images/logo.png" alt="NONDA"></div>
+  <div class="f-news">
+    <h4>NEWSLETTER</h4>
+    <p>SÃ© el primero en conocer los lanzamientos.</p>
+    <form id="newsForm" class="news-form">
+      <input type="email" required placeholder="TU EMAIL" aria-label="Email">
+      <button aria-label="Suscribirse"><svg><use href="#i-arrow"/></svg></button>
+    </form>
+    <small id="newsMsg"></small>
+  </div>
+  <div class="f-col"><h4>SHOP</h4><a href="#drop">SHOP ALL</a><a href="#drop">MEN</a><a href="#drop">WOMEN</a><a href="#outdoor">OUTDOOR</a></div>
+  <div class="f-col"><h4>COMPANY</h4><a href="#">ABOUT</a><a href="mailto:hello@nonda.com">CONTACT</a><a href="#">FAQ</a><a href="#">SHIPPING &amp; RETURNS</a></div>
+  <div class="f-follow">
+    <h4>FOLLOW US</h4>
+    <div class="social">
+      <a href="https://instagram.com/" target="_blank" rel="noopener" aria-label="Instagram"><svg><use href="#i-ig"/></svg></a>
+      <a href="https://tiktok.com/" target="_blank" rel="noopener" aria-label="TikTok"><svg><use href="#i-tt"/></svg></a>
+    </div>
+    <p class="copy">Â© <span id="year"></span> NONDA. ALL RIGHTS RESERVED.</p>
+    <p class="legal"><a href="#">AVISO LEGAL</a> Â· <a href="#">PRIVACIDAD</a> Â· <a href="#">COOKIES</a></p>
+  </div>
+</footer>
+
+<!-- MODAL PRODUCTO -->
+<div class="overlay" id="overlay"></div>
+<div class="modal" id="modal" role="dialog" aria-modal="true"></div>
+
+<!-- CARRITO -->
+<aside class="drawer" id="drawer" aria-label="Carrito">
+  <div class="drawer-head"><span>CART</span><button class="icon" data-close><svg><use href="#i-close"/></svg></button></div>
+  <div class="drawer-body" id="cartItems"></div>
+  <div class="drawer-foot" id="cartFoot"></div>
+</aside>
+
+<!-- MENÃš MÃ“VIL -->
+<aside class="mmenu" id="mmenu">
+  <div class="drawer-head"><span>MENU</span><button class="icon" data-close><svg><use href="#i-close"/></svg></button></div>
+  <nav><a href="#drop">SHOP</a><a href="#drop">MEN</a><a href="#drop">WOMEN</a><a href="#outdoor">OUTDOOR</a><a href="#footer">ABOUT</a><a href="#">ACCOUNT</a></nav>
+</aside>
+
+<!-- BÃšSQUEDA -->
+<div class="search" id="search">
+  <input type="search" id="searchInput" placeholder="BUSCAR PRODUCTOSâ€¦">
+  <div id="searchResults"></div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script src="products.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
+
