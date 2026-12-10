@@ -44,11 +44,21 @@ window.NONDA_PRODUCTS = [
   {
     id: "cap",
     line: "NONDA 001",
-    name: "CAP",
+    name: "TRAIL CAP",
     price: 34.99,
-    image: "images/cap.jpg",
+    image: "images/cap-1.jpg",
+    gallery: ["images/cap-1.jpg", "images/cap-2.jpg", "images/cap-4.jpg", "images/cap-3.jpg"],
     sizes: ["ONE SIZE"],
     soldOut: [],
-    description: "Gorra de seis paneles en sarga de algodón con logo NONDA bordado en 3D. Cierre ajustable."
+    description: "Gorra técnica de senderismo con cubrenuca desmontable. Protege del sol en rutas largas sin renunciar a la ventilación.",
+    details: [
+      "Tejido técnico ligero de secado rápido",
+      "Paneles laterales con microperforación láser para máxima transpiración",
+      "Cubrenuca largo con perforaciones, protege cuello y orejas del sol",
+      "Solapas frontales que se cierran bajo la barbilla con broches NONDA",
+      "Ajuste trasero con cordón elástico y tanca",
+      "Logo NONDA en relieve tono sobre tono",
+      "Talla única ajustable · Color: negro"
+    ]
   }
 ];

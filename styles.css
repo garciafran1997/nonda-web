@@ -198,3 +198,16 @@ svg{width:100%;height:100%}
 
 .hero h1{font-weight:400}
 .brand-logo,.hero-logo img,.outdoor-logo,.f-brand img{mix-blend-mode:lighten}
+
+/* Galeria y detalles de producto */
+.modal-img{position:relative;background:#0e0f14}
+.modal-img>img{width:100%;height:100%;object-fit:cover;filter:none}
+.thumbs{position:absolute;left:12px;bottom:12px;display:flex;gap:8px}
+.thumbs button{width:54px;height:66px;border:1px solid #333;opacity:.6;transition:.2s}
+.thumbs button.sel,.thumbs button:hover{opacity:1;border-color:#fff}
+.thumbs img{width:100%;height:100%;object-fit:cover}
+.m-details{list-style:none;display:flex;flex-direction:column;gap:7px;font-size:12px;line-height:1.5;color:#bdbdbd}
+.m-details li{padding-left:16px;position:relative}
+.m-details li::before{content:'';position:absolute;left:0;top:8px;width:7px;height:1px;background:#fff}
+.card-img img[src*=cap-]{object-position:center 35%}
+@media (max-width:760px){.modal-img{aspect-ratio:.8}}

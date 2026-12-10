@@ -38,13 +38,16 @@
     const p = byId(id); let size = p.sizes.length === 1 ? p.sizes[0] : null, qty = 1;
     const m = $("#modal");
     m.innerHTML = `
-      <div class="modal-img"><img src="${p.image}" alt="${p.name}"></div>
+      <div class="modal-img"><img id="mainImg" src="${p.image}" alt="${p.name}">
+        ${p.gallery && p.gallery.length > 1 ? `<div class="thumbs">${p.gallery.map((g, k) => `<button class="${k ? "" : "sel"}" data-g="${g}"><img src="${g}" alt=""></button>`).join("")}</div>` : ""}
+      </div>
       <div class="modal-body">
         <button class="close" data-close aria-label="Cerrar"><svg><use href="#i-close"/></svg></button>
         <div class="m-line">${p.line}</div>
         <h2 class="m-name">${p.name}</h2>
         <div class="m-price">${fmt(p.price)}</div>
         <p class="m-desc">${p.description}</p>
+        ${p.details ? `<div class="m-label">DETALLES</div><ul class="m-details">${p.details.map(d => `<li>${d}</li>`).join("")}</ul>` : ""}
         <div class="m-label">TALLA</div>
         <div class="sizes">${p.sizes.map(s => `<button class="size ${s === size ? "sel" : ""}" ${p.soldOut.includes(s) ? "disabled" : ""} data-s="${s}">${s}</button>`).join("")}</div>
         <div class="m-label">CANTIDAD</div>
@@ -56,6 +59,7 @@
     m.querySelectorAll(".size").forEach(b => b.onclick = () => {
       size = b.dataset.s; m.querySelectorAll(".size").forEach(x => x.classList.toggle("sel", x === b)); $("#merr").textContent = "";
     });
+    m.querySelectorAll("[data-g]").forEach(b => b.onclick = () => { $("#mainImg").src = b.dataset.g; m.querySelectorAll("[data-g]").forEach(x => x.classList.toggle("sel", x === b)); });
     m.querySelectorAll("[data-q]").forEach(b => b.onclick = () => { qty = Math.max(1, qty + +b.dataset.q); $("#mq").textContent = qty; });
     $("#addBtn").onclick = () => {
       if (!size) { $("#merr").textContent = "SELECCIONA UNA TALLA"; return; }
