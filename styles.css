@@ -216,3 +216,6 @@ svg{width:100%;height:100%}
 .card-img{aspect-ratio:4/5;background:#0d0d0f}
 .card-img img{object-fit:contain;object-position:center}
 .modal-img>img{object-fit:contain;max-height:92vh}
+
+.hero-img{object-position:65% 25%}
+@media (max-width:760px){.hero-img{object-position:60% 20%}}
