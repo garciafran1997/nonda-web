@@ -16,10 +16,22 @@ window.NONDA_PRODUCTS = [
     line: "NONDA 001",
     name: "SHELL JACKET",
     price: 119.99,
-    image: "images/jacket.jpg",
+    image: "images/jacket-1.jpg",
+    gallery: ["images/jacket-1.jpg", "images/jacket-2.jpg", "images/jacket-3.jpg", "images/jacket-4.jpg"],
     sizes: ["XS", "S", "M", "L", "XL", "XXL"],
     soldOut: [],
-    description: "Chaqueta técnica impermeable con capucha ajustable, cremalleras selladas y bolsillos de pecho. Diseñada para la ciudad y la montaña."
+    description: "Chaqueta técnica de senderismo impermeable y transpirable. Pensada para rutas de montaña con lluvia y viento, con un diseño limpio que también funciona en la ciudad.",
+    details: [
+      "Tejido técnico impermeable con tratamiento repelente al agua",
+      "Capucha envolvente con visera y ajuste mediante cordones elásticos",
+      "Cuello alto protector con cremallera hasta la barbilla",
+      "Cremallera frontal impermeable y bolsillos laterales con cremallera",
+      "Bolsillo con cremallera en la manga",
+      "Zonas perforadas en antebrazos y espalda para ventilar",
+      "Puños ajustables con velcro y bajo ajustable con cordón",
+      "Parche NONDA en el pecho y logo y \"UNBOUND SPIRIT\" en la espalda",
+      "Color: negro"
+    ]
   },
   {
     id: "hoodie",
