@@ -211,3 +211,8 @@ svg{width:100%;height:100%}
 .m-details li::before{content:'';position:absolute;left:0;top:8px;width:7px;height:1px;background:#fff}
 .card-img img[src*=cap-]{object-position:center 35%}
 @media (max-width:760px){.modal-img{aspect-ratio:.8}}
+
+/* Imagenes completas sin recorte */
+.card-img{aspect-ratio:4/5;background:#0d0d0f}
+.card-img img{object-fit:contain;object-position:center}
+.modal-img>img{object-fit:contain;max-height:92vh}
