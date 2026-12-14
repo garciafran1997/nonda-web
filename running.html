@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NONDA — Running | Colección Técnica de Running</title>
+<meta name="description" content="Colección técnica de running NONDA. Prendas ultraligeras y transpirables diseñadas para moverte sin límites.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lexend+Exa:wght@200;300;400&family=Syncopate:wght@400;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M16.5 16.5 21 21" stroke="currentColor" stroke-width="1.4"/></symbol>
+  <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M4 21c1-4.5 4.5-6.5 8-6.5s7 2 8 6.5" fill="none" stroke="currentColor" stroke-width="1.4"/></symbol>
+  <symbol id="i-bag" viewBox="0 0 24 24"><path d="M5 8h14l-1 13H6z" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M9 8V6a3 3 0 0 1 6 0v2" fill="none" stroke="currentColor" stroke-width="1.4"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M3 7h18M3 12h18M3 17h18" stroke="currentColor" stroke-width="1.4"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19" stroke="currentColor" stroke-width="1.4"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M3 12h17M14 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.4"/></symbol>
+  <symbol id="i-ig" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="17.3" cy="6.7" r="1.1" fill="currentColor"/></symbol>
+</svg>
+
+<div class="announce" id="announce">NONDA 001 — FIRST DROP</div>
+<header class="header">
+  <a href="index.html" class="brand" aria-label="NONDA inicio">
+    <img src="images/logo.png" alt="NONDA" class="brand-logo">
+  </a>
+  <nav class="nav" id="nav">
+    <a href="index.html#drop">SHOP</a><a href="senderismo.html">SENDERISMO</a><a href="running.html" class="active">RUNNING</a><a href="index.html#drop">MEN</a><a href="index.html#drop">WOMEN</a><a href="index.html#outdoor">OUTDOOR</a><a href="#footer">ABOUT</a>
+  </nav>
+  <div class="icons">
+    <button class="icon" id="searchBtn" aria-label="Buscar"><svg><use href="#i-search"/></svg></button>
+    <button class="icon hide-m" aria-label="Cuenta"><svg><use href="#i-user"/></svg></button>
+    <button class="icon cart-btn" id="cartBtn" aria-label="Carrito"><svg><use href="#i-bag"/></svg><span class="count" id="cartCount">0</span></button>
+    <button class="icon show-m" id="menuBtn" aria-label="Menú"><svg><use href="#i-menu"/></svg></button>
+  </div>
+</header>
+
+<section class="page-head">
+  <img src="images/hero.jpg" alt="NONDA Running" class="page-head-img">
+  <div class="page-head-content">
+    <a href="index.html" class="back-link">← VOLVER AL INICIO</a>
+    <h1>RUNNING</h1>
+    <p>COLECCIÓN TÉCNICA DE RUNNING / LIGHTWEIGHT PERFORMANCE</p>
+  </div>
+</section>
+
+<main class="drop page-main">
+  <h2 class="section-title"><span>COLECCIÓN RUNNING</span></h2>
+  <div id="running-content"></div>
+</main>
+
+<footer class="footer" id="footer">
+  <div class="f-brand"><img src="images/logo.png" alt="NONDA"></div>
+  <div class="f-news">
+    <h4>NEWSLETTER</h4>
+    <p>Sé el primero en conocer los lanzamientos.</p>
+    <form id="newsForm" class="news-form">
+      <input type="email" required placeholder="TU EMAIL" aria-label="Email">
+      <button aria-label="Suscribirse"><svg><use href="#i-arrow"/></svg></button>
+    </form>
+    <small id="newsMsg"></small>
+  </div>
+  <div class="f-col"><h4>SHOP</h4><a href="index.html#drop">SHOP ALL</a><a href="senderismo.html">SENDERISMO</a><a href="running.html">RUNNING</a><a href="index.html#drop">MEN</a><a href="index.html#drop">WOMEN</a><a href="index.html#outdoor">OUTDOOR</a></div>
+  <div class="f-col"><h4>COMPANY</h4><a href="index.html">ABOUT</a><a href="mailto:hello@nonda.com">CONTACT</a><a href="#">FAQ</a><a href="#">SHIPPING &amp; RETURNS</a></div>
+  <div class="f-follow">
+    <h4>FOLLOW US</h4>
+    <div class="social">
+      <a href="https://www.instagram.com/nonda.world?avpt=Yno2YXRzMmtiZTNh" target="_blank" rel="noopener" aria-label="Instagram"><svg><use href="#i-ig"/></svg></a>
+    </div>
+    <p class="copy">© <span id="year"></span> NONDA. ALL RIGHTS RESERVED.</p>
+    <p class="legal"><a href="#">AVISO LEGAL</a> · <a href="#">PRIVACIDAD</a> · <a href="#">COOKIES</a></p>
+  </div>
+</footer>
+
+<div class="overlay" id="overlay"></div>
+<div class="modal" id="modal" role="dialog" aria-modal="true"></div>
+
+<aside class="drawer" id="drawer" aria-label="Carrito">
+  <div class="drawer-head"><span>CART</span><button class="icon" data-close><svg><use href="#i-close"/></svg></button></div>
+  <div class="drawer-body" id="cartItems"></div>
+  <div class="drawer-foot" id="cartFoot"></div>
+</aside>
+
+<aside class="mmenu" id="mmenu">
+  <div class="drawer-head"><span>MENU</span><button class="icon" data-close><svg><use href="#i-close"/></svg></button></div>
+  <nav><a href="index.html#drop">SHOP</a><a href="senderismo.html">SENDERISMO</a><a href="running.html">RUNNING</a><a href="index.html#drop">MEN</a><a href="index.html#drop">WOMEN</a><a href="index.html#outdoor">OUTDOOR</a><a href="#footer">ABOUT</a><a href="#">ACCOUNT</a></nav>
+</aside>
+
+<div class="search" id="search">
+  <input type="search" id="searchInput" placeholder="BUSCAR PRODUCTOS…">
+  <div id="searchResults"></div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script src="products.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -20,18 +20,20 @@
 
   const byCat = cat => P.filter(p => !p.categories || p.categories.includes(cat));
 
-  $("#grid").innerHTML = byCat("drop").map(cardHtml).join("");
-  $("#grid-senderismo").innerHTML = byCat("senderismo").map(cardHtml).join("");
+  if ($("#grid")) $("#grid").innerHTML = byCat("drop").map(cardHtml).join("");
+  if ($("#grid-senderismo")) $("#grid-senderismo").innerHTML = byCat("senderismo").map(cardHtml).join("");
 
-  const runItems = byCat("running");
-  $("#running-content").innerHTML = runItems.length
-    ? `<div class="grid">${runItems.map(cardHtml).join("")}</div>`
-    : `<div class="coming-soon">
-        <div class="cs-tag">NONDA RUN / 002</div>
-        <h3>COLECCIÓN RUNNING — PRÓXIMAMENTE</h3>
-        <p>Prendas técnicas ultraligeras, transpirables y diseñadas para rendir en cada kilómetro.</p>
-        <a href="#footer" class="btn-outline">AVISADME DEL LANZAMIENTO</a>
-      </div>`;
+  if ($("#running-content")) {
+    const runItems = byCat("running");
+    $("#running-content").innerHTML = runItems.length
+      ? `<div class="grid">${runItems.map(cardHtml).join("")}</div>`
+      : `<div class="coming-soon">
+          <div class="cs-tag">NONDA RUN / 002</div>
+          <h3>COLECCIÓN RUNNING — PRÓXIMAMENTE</h3>
+          <p>Prendas técnicas ultraligeras, transpirables y diseñadas para rendir en cada kilómetro.</p>
+          <a href="#footer" class="btn-outline">AVISADME DEL LANZAMIENTO</a>
+        </div>`;
+  }
 
   document.addEventListener("click", e => {
     const c = e.target.closest(".grid .card");

@@ -220,17 +220,27 @@ svg{width:100%;height:100%}
 .hero-img{object-position:65% 25%}
 @media (max-width:760px){.hero-img{object-position:60% 20%}}
 
-/* Secciones Senderismo y Running */
-.collection-sec{border-top:1px solid var(--line);padding-top:46px}
-.section-sub{text-align:center;font-size:10px;letter-spacing:.22em;color:var(--mute);margin:-18px 0 32px}
-.coming-soon{border:1px solid var(--line);background:#0f0f11;padding:48px 24px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:14px}
+/* Secciones y páginas independientes (Senderismo y Running) */
+.nav a.active::after{width:100%}
+.page-head{position:relative;height:240px;overflow:hidden;display:flex;align-items:flex-end;background:#0b0b0b;border-bottom:1px solid var(--line)}
+.page-head-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 35%;filter:grayscale(1) brightness(.55)}
+.page-head::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(0deg,var(--bg) 0%,rgba(11,11,11,.65) 45%,rgba(11,11,11,.25) 100%)}
+.page-head-content{position:relative;z-index:2;padding:28px 8%;display:flex;flex-direction:column;gap:10px}
+.back-link{font-size:10px;letter-spacing:.2em;color:var(--mute);transition:.2s;width:max-content}
+.back-link:hover{color:#fff}
+.page-head h1{font-family:'Lexend Exa',sans-serif;font-weight:300;font-size:clamp(24px,3.8vw,44px);letter-spacing:.24em}
+.page-head p{font-size:10.5px;letter-spacing:.22em;color:#cfcfcf}
+.page-main{min-height:46vh;padding-top:42px}
+.coming-soon{border:1px solid var(--line);background:#0f0f11;padding:56px 24px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:14px}
 .cs-tag{font-size:10px;letter-spacing:.26em;color:var(--mute)}
 .coming-soon h3{font-family:'Lexend Exa',sans-serif;font-weight:300;font-size:clamp(14px,1.8vw,20px);letter-spacing:.22em}
 .coming-soon p{font-size:12px;color:#bdbdbd;max-width:460px;line-height:1.7;margin-bottom:8px}
 @media (max-width:760px){
-  .collection-sec{padding-top:28px}
-  .section-sub{font-size:8.5px;margin:-8px 0 18px}
-  .coming-soon{padding:32px 16px}
+  .page-head{height:175px}
+  .page-head-content{padding:18px 16px;gap:6px}
+  .page-head p{font-size:8.5px}
+  .page-main{padding-top:24px}
+  .coming-soon{padding:36px 16px}
   .coming-soon h3{font-size:12px}
   .coming-soon p{font-size:11px}
 }
