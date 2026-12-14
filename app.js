@@ -35,12 +35,41 @@
         </div>`;
   }
 
+  if ($("#adventure-grid") && window.NONDA_ADVENTURES) {
+    const A = window.NONDA_ADVENTURES;
+    $("#adventure-grid").innerHTML = A.map((a, idx) => `
+      <figure class="adv-card" data-adv="${idx}" tabindex="0">
+        <div class="adv-img"><img src="${a.image}" alt="${a.title}" loading="lazy"></div>
+        <figcaption class="adv-meta">
+          <div class="adv-title">${a.title}</div>
+          <div class="adv-sub">${a.location} · ${a.author}</div>
+        </figcaption>
+      </figure>`).join("");
+
+    const openAdv = idx => {
+      const a = A[idx], m = $("#modal");
+      m.classList.add("lightbox");
+      m.innerHTML = `
+        <button class="close lb-close" data-close aria-label="Cerrar"><svg><use href="#i-close"/></svg></button>
+        <div class="lb-img"><img src="${a.image}" alt="${a.title}"></div>
+        <div class="lb-caption">
+          <div class="adv-title">${a.title}</div>
+          <div class="adv-sub">${a.location} · ${a.author}</div>
+        </div>`;
+      open(m);
+    };
+
+    $("#adventure-grid").addEventListener("click", e => { const c = e.target.closest(".adv-card"); if (c) openAdv(+c.dataset.adv); });
+    $("#adventure-grid").addEventListener("keydown", e => { if (e.key === "Enter" && e.target.matches(".adv-card")) openAdv(+e.target.dataset.adv); });
+  }
+
   document.addEventListener("click", e => {
     const c = e.target.closest(".grid .card");
-    if (c) openProduct(c.dataset.id);
+    if (c) { $("#modal").classList.remove("lightbox"); openProduct(c.dataset.id); }
   });
   document.addEventListener("keydown", e => {
     if (e.key === "Enter" && e.target.matches(".grid .card") && e.target.dataset.id) {
+      $("#modal").classList.remove("lightbox");
       openProduct(e.target.dataset.id);
     }
   });
@@ -62,6 +91,7 @@
   function openProduct(id) {
     const p = byId(id); let size = p.sizes.length === 1 ? p.sizes[0] : null, qty = 1;
     const m = $("#modal");
+    m.classList.remove("lightbox");
     m.innerHTML = `
       <div class="modal-img"><img id="mainImg" src="${p.image}" alt="${p.name}">
         ${p.gallery && p.gallery.length > 1 ? `<div class="thumbs">${p.gallery.map((g, k) => `<button class="${k ? "" : "sel"}" data-g="${g}"><img src="${g}" alt=""></button>`).join("")}</div>` : ""}

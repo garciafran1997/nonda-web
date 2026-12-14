@@ -140,3 +140,22 @@ window.NONDA_PRODUCTS = [
   }
   ============================================================ */
 ];
+
+/* ============================================================
+   NONDA — ADVENTURE WORLD (GALERÍA COMUNIDAD EDITABLE)
+   Añade aquí nuevas fotos de aventuras de la comunidad.
+   ============================================================ */
+window.NONDA_ADVENTURES = [
+  {
+    image: "images/adventure-1.jpg",
+    title: "CUMBRE ENTRE NIEBLA",
+    location: "ALTA MONTAÑA",
+    author: "@nonda.world"
+  },
+  {
+    image: "images/adventure-2.jpg",
+    title: "SALTO AL VACÍO",
+    location: "ALPES · WINGSUIT",
+    author: "@nonda.world"
+  }
+];
