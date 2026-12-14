@@ -7,8 +7,8 @@
   $("#announce").textContent = C.announcement;
   $("#year").textContent = new Date().getFullYear();
 
-  /* ---------- GRID ---------- */
-  $("#grid").innerHTML = P.map(p => `
+  /* ---------- GRIDS BY COLLECTION ---------- */
+  const cardHtml = p => `
     <article class="card" data-id="${p.id}" tabindex="0">
       <div class="card-img"><img src="${p.image}" alt="${p.line} ${p.name}" loading="lazy"></div>
       <div class="card-info">
@@ -16,9 +16,32 @@
         <div class="card-name">${p.name}</div>
         <div class="card-price">${fmt(p.price)}</div>
       </div>
-    </article>`).join("");
-  $("#grid").addEventListener("click", e => { const c = e.target.closest(".card"); if (c) openProduct(c.dataset.id); });
-  $("#grid").addEventListener("keydown", e => { if (e.key === "Enter" && e.target.dataset.id) openProduct(e.target.dataset.id); });
+    </article>`;
+
+  const byCat = cat => P.filter(p => !p.categories || p.categories.includes(cat));
+
+  $("#grid").innerHTML = byCat("drop").map(cardHtml).join("");
+  $("#grid-senderismo").innerHTML = byCat("senderismo").map(cardHtml).join("");
+
+  const runItems = byCat("running");
+  $("#running-content").innerHTML = runItems.length
+    ? `<div class="grid">${runItems.map(cardHtml).join("")}</div>`
+    : `<div class="coming-soon">
+        <div class="cs-tag">NONDA RUN / 002</div>
+        <h3>COLECCIÓN RUNNING — PRÓXIMAMENTE</h3>
+        <p>Prendas técnicas ultraligeras, transpirables y diseñadas para rendir en cada kilómetro.</p>
+        <a href="#footer" class="btn-outline">AVISADME DEL LANZAMIENTO</a>
+      </div>`;
+
+  document.addEventListener("click", e => {
+    const c = e.target.closest(".grid .card");
+    if (c) openProduct(c.dataset.id);
+  });
+  document.addEventListener("keydown", e => {
+    if (e.key === "Enter" && e.target.matches(".grid .card") && e.target.dataset.id) {
+      openProduct(e.target.dataset.id);
+    }
+  });
 
   /* ---------- PANELS ---------- */
   const overlay = $("#overlay");
